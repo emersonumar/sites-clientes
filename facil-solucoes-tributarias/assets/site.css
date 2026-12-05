@@ -341,3 +341,24 @@ footer a:hover{color:#fff}
 
 @media (max-width:1024px){.sistemas .grid,.blog-cards{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.sistemas .grid,.blog-cards{grid-template-columns:1fr}}
+
+/* Google Meu Negócio */
+.gmn{background:var(--paper)}
+.gmn .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px;align-items:stretch}
+.gcard{background:#fff;border-radius:var(--r-lg);box-shadow:var(--shadow);padding:36px 34px}
+.gtop{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.gcard h2{font-size:clamp(24px,2.8vw,32px);font-weight:800;margin:16px 0 10px}
+.nota{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.nota b{font-family:Montserrat;font-size:30px;font-weight:800}
+.stars{color:#fbbc04;font-size:20px;letter-spacing:2px}
+.nota a{color:var(--green);font-weight:600;font-size:14.5px;text-decoration:underline}
+.gcard blockquote{margin:22px 0;padding:18px 20px;background:var(--paper);border-radius:14px;font-size:16px;color:var(--ink)}
+.gcard cite{display:block;margin-top:8px;font-style:normal;font-size:13px;color:var(--muted)}
+.ginfo{list-style:none;display:grid;gap:10px;margin-bottom:26px}
+.ginfo li{display:flex;gap:10px;font-size:15px;color:#2c3a2e}
+.ginfo .ico{color:var(--green);flex:none;width:20px;height:20px}
+.gbtns{display:flex;gap:10px;flex-wrap:wrap}
+.gbtns .btn{padding:13px 20px;font-size:12px}
+.gmap{border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--shadow);min-height:420px;background:#e8eee5}
+.gmap iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+@media (max-width:1024px){.gmn .wrap{grid-template-columns:1fr}.gmap,.gmap iframe{min-height:320px}}
