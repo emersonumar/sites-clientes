@@ -1,3 +1,2 @@
 User-agent: *
 Disallow: /
-Sitemap: https://facilsolucoestributarias.com.br/sitemap.xml
