@@ -1,0 +1,3 @@
+﻿Código interno;Nome do produto;Marca;Categoria;Para (cão/gato/outros);Preço de venda (R$);Preço promocional (R$);Custo (R$);Estoque;Código de barras (EAN);NCM;Peso com embalagem (kg);Comprimento (cm);Largura (cm);Altura (cm);Precisa de receita? (sim/não);Vender onde (site/Shopee/ML);Foto (nome do arquivo ou link);Descrição curta
+EXEMPLO-01;Ração Premium Cães Adultos Frango 15 kg;Marca X;Ração;cão;289,90;;210,00;8;7890000000001;2309.10.00;15,3;60;40;12;não;site;racao-marca-x-15kg.jpg;Ração completa para cães adultos de porte médio e grande.
+EXEMPLO-02;Petisco Bifinho Carne 65 g;Marca Y;Petiscos;cão;12,90;;7,50;40;7890000000002;2309.10.00;0,08;20;12;3;não;site, Shopee;bifinho-marca-y.jpg;Petisco macio sabor carne.
